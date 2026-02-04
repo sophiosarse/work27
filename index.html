@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<!--<p id="demo"></p>-->
+<!--<script>-->
+<!--    const myPara = document.getElementById("demo");-->
+
+<!--    myPara.innerHTML = "Hello World!";-->
+<!--</script>-->
+
+<!--<p class="demo"></p>-->
+
+<!--<script>-->
+<!--    const myPara = document.querySelector(".demo");-->
+
+<!--    myPara.innerHTML = "Hello World!";-->
+<!--</script>-->
+
+<!--<p class="demo">One</p>-->
+<!--<p class="demo">Two</p>-->
+
+<!--<script>-->
+<!--    const myItems = document.querySelector(".demo");-->
+
+<!--    myItems[0].innerHTML = "First";-->
+<!--</script>-->
+
+<!--<div id="elem">-->
+<!--    <div id="elem-content">Element</div>-->
+<!--</div>-->
+
+<!--<script>-->
+<!--    let elem = document.getElementById('elem');-->
+
+<!--    elem.style.background = 'red';-->
+<!--</script>-->
+
+<!--<div id="elem">-->
+<!--    <div id="elem-content">Element</div>-->
+<!--</div>-->
+
+<!--<script>-->
+<!--    elem.style.background = 'red';-->
+
+<!--</script>-->
+
+<!--<div id="elem"></div>-->
+
+<!--<script>-->
+<!--    let elem = 5;-->
+
+<!--    alert(elem);-->
+<!--</script>-->
+
+<!--<ul>-->
+<!--    <li>The</li>-->
+<!--    <li>test</li>-->
+<!--</ul>-->
+<!--<ul>-->
+<!--    <li>has</li>-->
+<!--    <li>passed</li>-->
+<!--</ul>-->
+<!--<script>-->
+<!--    let elements = document.querySelectorAll('ul > li:last-child');-->
+
+<!--    for (let elem of elements) {-->
+<!--        alert(elem.innerHTML);-->
+<!--    }-->
+<!--</script>-->
+
+
+<!--<h1>Contents</h1>-->
+<!--<div class="contents">-->
+<!--    <ul class="book">-->
+<!--        <li class="chapter">Chapter 1</li>-->
+<!--        <li class="chapter">Chapter 2</li>-->
+<!--    </ul>-->
+<!--</div>-->
+<!--<script>-->
+<!--    let chapter = document.querySelector('.chapter');-->
+<!--    alert(chapter.closest('.book'));-->
+<!--    alert(chapter.closest('.contents'));-->
+<!--    alert(chapter.closest('h1'));-->
+<!--</script>-->
+
+
+<!--<table id="table">-->
+<!--    <tr>-->
+<!--        <td>Your age:</td>-->
+
+<!--        <td>-->
+<!--            <label>-->
+<!--                <input type="radio" name="age" value="young" checked> less than 18-->
+<!--            </label>-->
+<!--            <label>-->
+<!--                <input type="radio" name="age" value="mature"> from 18 to 50-->
+<!--            </label>-->
+<!--            <label>-->
+<!--                <input type="radio" name="age" value="senior"> more than 60-->
+<!--            </label>-->
+<!--        </td>-->
+<!--    </tr>-->
+<!--</table>-->
+<!--<script>-->
+<!--    let inputs = table.getElementsByTagName('input');-->
+<!--    for (let input of inputs) {-->
+<!--        alert( input.value + ': ' + input.checked );-->
+<!--    }-->
+<!--</script>-->
+
+<!--<form name="my-form">-->
+<!--    <div class="article">Article</div>-->
+<!--    <div class="long article">Long article</div>-->
+<!--</form>-->
+
+<!--<script>-->
+<!--    let form = document.getElementsByName('my-form')[0];-->
+
+<!--    let articles = form.getElementsByClassName('article');-->
+<!--    alert(articles.length);-->
+<!--</script>-->
+
+
+<!--<div>First div</div>-->
+<!--<script>-->
+<!--    let divs = document.getElementsByTagName('div');-->
+<!--    alert(divs.length);-->
+<!--</script>-->
+<!--<div>Second div</div>-->
+<!--<script>-->
+<!--    alert(divs.length);-->
+<!--</script>-->
+
+
+<!--<div>First div</div>-->
+<!--<script>-->
+<!--    let divs = document.querySelectorAll('div');-->
+<!--    alert(divs.length);-->
+<!--</script>-->
+<!--<div>Second div</div>-->
+<!--<script>-->
+<!--    alert(divs.length);-->
+<!--</script>-->
+
+
+<!--<script>-->
+<!--    let elem = document.body;-->
+<!--    alert(elem.nodeType);-->
+<!--    alert(elem.firstChild.nodeType);-->
+<!--    alert( document.nodeType );-->
+<!--</script>-->
+
+
+<!--<script>-->
+<!--alert( document.body.firstChild.tagName );-->
+<!--alert( document.body.firstChild.nodeName );-->
+<!--alert( document.tagName );-->
+<!--alert( document.nodeName );-->
+<!--</script>-->
+
+
+<!--<p>A paragraph</p>-->
+<!--<div>A div</div>-->
+<!--<script>-->
+<!--    alert( document.body.innerHTML );-->
+<!--    document.body.innerHTML = 'The new BODY!';-->
+<!--</script>-->
+
+<!--<script>-->
+<!--    document.body.innerHTML = '<b>test'; // forgot to close the tag-->
+<!--    alert( document.body.innerHTML ); // <b>test</b> (fixed)-->
+<!--</script>-->
+
+<!--<div>Hello, world!</div>-->
+<!--<script>-->
+<!--    let div = document.querySelector('div');-->
+<!--    div.outerHTML = '<p>A new element</p>';-->
+<!--    alert(div.outerHTML);-->
+<!--</script>-->
+
+
+<!--<div id="news">-->
+<!--    <h1>Headline!</h1>-->
+<!--    <p>Martians attack people!</p>-->
+<!--</div>-->
+<!--<script>-->
+<!--    alert(news.textContent);-->
+<!--</script>-->
+
+
+<!--<div id="elem1"></div>-->
+<!--<div id="elem2"></div>-->
+<!--<script>-->
+<!--    let name = prompt("What's your name?", "<b>Winnie-the-Pooh!</b>");-->
+<!--    elem1.innerHTML = name;-->
+<!--    elem2.textContent = name;-->
+<!--</script>-->
+
+<!--<div>Both divs below are hidden</div>-->
+<!--<div hidden>With the attribute "hidden"</div>-->
+<!--<div id="elem">JavaScript assigned the property "hidden"</div>-->
+<!--<script>-->
+<!--    elem.hidden = true;-->
+<!--</script>-->
+
+<!--<input type="text" id="elem" value="value">-->
+<!--<script>-->
+<!--    alert(elem.type);-->
+<!--    alert(elem.id);-->
+<!--    alert(elem.value);-->
+<!--</script>-->
+
+<!--<div id="elem" about="Elephant"></div>-->
+<!--<script>-->
+<!--    alert( elem.getAttribute('About') );-->
+<!--    elem.setAttribute('Test', 123);-->
+<!--    alert( elem.outerHTML );-->
+<!--    for (let attr of elem.attributes) {-->
+<!--        alert( `${attr.name} = ${attr.value}` );-->
+<!--    }-->
+<!--</script>-->
+
+<!--<div id="div" style="color:red;font-size:120%">Hello</div>-->
+<!--<script>-->
+<!--    alert(div.getAttribute('style'));-->
+<!--    alert(div.style);-->
+<!--    alert(div.style.color);-->
+<!--</script>-->
+
+<!--<a id="a" href="#hello">link</a>-->
+<!--<script>-->
+<!--    alert(a.getAttribute('href'));-->
+<!--    alert(a.href );-->
+<!--</script>-->
+
+<!--<div show-info="name"></div>-->
+<!--<div show-info="age"></div>-->
+
+<!--<script>-->
+<!--    let user = {-->
+<!--        name: "Pete",-->
+<!--        age: 25-->
+<!--    };-->
+<!--    for(let div of document.querySelectorAll('[show-info]')) {-->
+<!--        let field = div.getAttribute('show-info');-->
+<!--        div.innerHTML = user[field];-->
+<!--    }-->
+<!--</script>-->
+
+<!--<style>-->
+<!--    .order[order-state="new"] {-->
+<!--        color: green;-->
+<!--    }-->
+<!--    .order[order-state="pending"] {-->
+<!--        color: blue;-->
+<!--    }-->
+<!--    .order[order-state="canceled"] {-->
+<!--        color: red;-->
+<!--    }-->
+<!--</style>-->
+<!--<div class="order" order-state="new">-->
+<!--    A new order.-->
+<!--</div>-->
+<!--<div class="order" order-state="pending">-->
+<!--    A pending order.-->
+<!--</div>-->
+<!--<div class="order" order-state="canceled">-->
+<!--    A canceled order.-->
+<!--</div>-->
+
+<!--<style>-->
+<!--    .order[data-order-state="new"] {-->
+<!--        color: green;-->
+<!--    }-->
+<!--    .order[data-order-state="pending"] {-->
+<!--        color: blue;-->
+<!--    }-->
+<!--    .order[data-order-state="canceled"] {-->
+<!--        color: red;-->
+<!--    }-->
+<!--</style>-->
+<!--<div id="order" class="order" data-order-state="new">-->
+<!--    A new order.-->
+<!--</div>-->
+<!--<script>-->
+<!--    alert(order.dataset.orderState);-->
+<!--    order.dataset.orderState = "pending";-->
+<!--</script>-->
+
+
+
+<!--<div data-widget-name="menu">Choose the genre</div>-->
+
+<!--<script>-->
+<!--    let elem = document.querySelector('[data-widget-name]');-->
+
+<!--    alert(elem.dataset.widgetName);-->
+<!--    alert(elem.getAttribute('data-widget-name'));-->
+<!--</script>-->
+
+
+<!--<script>-->
+<!--    const heading = document.createElement("h1");-->
+<!--    const headingText = document.createTextNode("Big Head!");-->
+<!--    heading.appendChild(headingText);-->
+<!--    document.body.appendChild(heading);-->
+<!--</script>-->
+
+<!--1-->
+<!--<div class="container">-->
+<!--    <textarea class="story"></textarea>-->
+<!--    <button id="set-text" type="button">Set text content</button>-->
+<!--    <button id="clear-text" type="button">Clear text content</button>-->
+<!--</div>-->
+
+
+<!--2-->
+<!--<div class="container">-->
+<!--    <div class="parent">parent</div>-->
+<!--    <button id="add-child" type="button">Add a child</button>-->
+<!--    <button id="remove-child" type="button">Remove child</button>-->
+<!--</div>-->
+
+<!--<p id="p1">Hello World!</p>-->
+
+<!--<script>-->
+<!--    document.getElementById("p1").innerHTML = "New text!";-->
+<!--</script>-->
+
+<!--<h1 id="id01">Old Heading</h1>-->
+
+<!--<script>-->
+<!--    const element = document.getElementById("id01");-->
+<!--    element.innerHTML = "New Heading";-->
+<!--</script>-->
+
+<!--<img id="myImage" src="smiley.gif">-->
+
+<!--<script>-->
+<!--    document.getElementById("myImage").src = "landscape.jpg";-->
+<!--</script>-->
+
+<!--<p id="p2">Hello World!</p>-->
+
+<!--<script>-->
+<!--    document.getElementById("p2").style.color = "blue";-->
+<!--</script>-->
+
+<!--<h1 id="id1">My Heading 1</h1>-->
+
+<!--<button type="button"-->
+<!--        onclick="document.getElementById('id1').style.color = 'red'">-->
+<!--    Click Me!</button>-->
+
+
+<!--Challenge 1:-->
+<!--<div id="colorBox"></div>-->
+<!--<button id="redBtn">Red</button>-->
+<!--<button id="greenBtn">Green</button>-->
+<!--<button id="blueBtn">Blue</button>-->
+
+
+<!--    Challenge 2:-->
+<!--    <ul id="itemList"></ul>-->
+
+<!--    დავალება 1:-->
+<!--    <h1>hello world</h1>-->
+<!--    <p>text</p>-->
+
+<!--    <button id="toggleBtn">Dark Mode</button>-->
+
+<!--    დავალება 2:-->
+<!--    <h1 id="count">0</h1>-->
+<!--    <button id="plusBtn">+</button>-->
+<!--    <button id="minusBtn">-</button>-->
+
+<!--    Dark Mode Toggle-->
+
+<!--    <h1>Hello World</h1>-->
+<!--    <p>This page can switch between light and dark theme.</p>-->
+
+<!--    <button id="themeBtn">Dark Mode</button>-->
+
+<!--    Simple Counter-->
+<!--    <h1>Counter</h1>-->
+
+<!--    <span id="count">0</span>-->
+
+<!--    <div>-->
+<!--        <button id="increaseBtn">increase</button>-->
+<!--        <button id="decreaseBtn">reduction</button>-->
+<!--    </div>-->
+
+<!--    Input Mirro-->
+<!--    <input type="text" id="textInput" placeholder="enter text">-->
+<!--    <button id="showBtn">Show</button>-->
+
+<!--    <h3 id="displayText"></h3>-->
+
+<!--    List Generator-->
+<!--    <button id="addBtn">დაამატე წევრი</button>-->
+<!--    <ul id="memberList"></ul>-->
+
+    <script src="index.js"></script>
+</body>
+</html>
